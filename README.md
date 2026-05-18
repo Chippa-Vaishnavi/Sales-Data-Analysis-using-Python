@@ -20,7 +20,7 @@ The goal is to analyze sales patterns, identify trends, and extract meaningful b
 - NumPy
 - Matplotlib
 - Seaborn
-- Jupyter Notebook
+- Jupyter Notebook / VS code
 
 ---
 
